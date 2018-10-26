@@ -24,8 +24,8 @@ A la fin de chaque partie, le jeu propose au joueur s’il désire relancer une 
 
 ### Dans le mode multijoueur : 
 
-Le mode multijoueur utilisera des sockets pour que les deux joueurs puissent jouer une partie. 
- 
+Le mode multijoueur utilisera des sockets pour que les deux joueurs puissent jouer une partie. Le joueur qui initie la partie sera le serveur et le deuxième joueur le client, ils pourront de cette manière échanger les données durant la partie. 
+  
 Le joueur qui initie la partie crée la combinaison secrète, il a le choix entre les différents niveaux (différents nombres de couleur et de tentative). Il doit guider l’autre joueur à la fin de chaque tentative en lui signalant s’il a trouvé une couleur ou un emplacement correct. 
 
 ### Améliorations possibles :

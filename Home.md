@@ -1,3 +1,11 @@
 Welcome to the Projet-Java wiki!
 
 Nous allons créer un Mastermind !
+
+
+## Echéances
+- [ ] 26 octobre : document avec composition de groupe et cahier de charges
+- [ ] 9 novembre 18h : Diagramme de classes UML
+- [ ] 16 novembre 18h : remise d'une classe par étudiant
+- [ ] 28 novembre : démo de l'interface console
+- [ ] 21 décembre 16h : échéance finale

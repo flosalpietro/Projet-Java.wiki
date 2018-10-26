@@ -2,6 +2,10 @@ Welcome to the Projet-Java wiki!
 
 Nous allons créer un Mastermind !
 
+**Groupe : **
+- Clement Brancart
+- Brahmi Nassim
+- Florence Salpietro
 
 ## Echéances
 - [ ] 26 octobre : document avec composition de groupe et cahier de charges

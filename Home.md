@@ -2,7 +2,7 @@ Welcome to the Projet-Java wiki!
 
 Nous allons créer un Mastermind !
 
-**Groupe**
+**Groupe :**
 - Clement Brancart
 - Brahmi Nassim
 - Florence Salpietro

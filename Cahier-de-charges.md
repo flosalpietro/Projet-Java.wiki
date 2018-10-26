@@ -28,4 +28,7 @@ Le mode multijoueur utilisera des sockets pour que les deux joueurs puissent jou
  
 Le joueur qui initie la partie crée la combinaison secrète, il a le choix entre les différents niveaux (différents nombres de couleur et de tentative). Il doit guider l’autre joueur à la fin de chaque tentative en lui signalant s’il a trouvé une couleur ou un emplacement correct. 
 
-Les joueurs pourront communiquer à l’aide d’un petit Chat (si on a le temps).
+### Améliorations possibles :
+- Les joueurs pourront communiquer à l’aide d’un petit Chat.
+- Le joueur peut décider du nombre de couleur et du nombre de tentative avant de commencer une partie.
+- La longueur de la combinaison est variable.

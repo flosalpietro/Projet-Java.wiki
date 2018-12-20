@@ -10,7 +10,7 @@ Celle-ci est capable de générer un code random et de le comparer avec le code 
 Devrait etre capable de se connecter à un serveur comme ça les deux joueurs pourrait essayer de trouver le plus rapidement la combinaison secrète qui un code random. Tout ceci à l'aide de sockets.
 ***
 
-####Regles
+###Regles
 ***
 Multiplayer:
 ***		        	  

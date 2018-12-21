@@ -6,8 +6,6 @@
     - Console : suivez les instructions à l'écran et faites vos propositions de combinaison grâce à des nombres.   
 
 
-    ou 
-
 * Lancer la classe MainFrame dans le package viewGraphique pour l'interface graphique
 
 

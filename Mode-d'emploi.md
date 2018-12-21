@@ -1,10 +1,12 @@
-Ouvrir le projet jeuMastermind,
+### Comment lancer le Mastermind ? 
 
-lancer Main dans le package viewConsole pour la vue console 
+* Ouvrir le projet jeuMastermind,
 
-ou 
+* lancer Main dans le package viewConsole pour la vue console 
 
-lancer MainFrame dans le package viewGraphique pour l'interface graphique.
+    ou 
+
+* lancer MainFrame dans le package viewGraphique pour l'interface graphique.
 
 Console : suivez les instructions à l'écran et faites vos propositions de combinaison grâce à des nombres.
 
